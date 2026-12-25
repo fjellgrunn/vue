@@ -1,0 +1,62 @@
+{
+  "format": "fjell.agent/1",
+  "id": "vue",
+  "title": "Vue readers",
+  "role": "vue",
+  "language": "typescript",
+  "distribution": {
+    "name": "@fjell/vue",
+    "channel": "source",
+    "version": "0.1.0",
+    "entry": "AGENTS.md"
+  },
+  "decision": {
+    "when": "A reactive selection can change while the previous request is still in flight. Bind the visible projection to its exact loading context.",
+    "skip": "A component that renders fixed props synchronously does not need a loading composable.",
+    "boundary": "The server supplies an authorized named view. A client-side filter cannot make an over-broad response safe."
+  },
+  "integration": {
+    "surface": [
+      "useFjellView",
+      "useFjellPage"
+    ],
+    "approach": "Provide a loader you control and a non-sensitive label for its authority context. Drive a Vue effect scope through rapid context and page changes. Dispose that scope and confirm that completions cannot restore obsolete data.",
+    "discovery": "Start at the root of the checked-out project. Match its revision to the consuming lockfile or the example's edition."
+  },
+  "exercise": {
+    "task": "Build a controlled loader for two owners with the same local entry number. Change the owner before the first load finishes and resolve the requests in reverse order.",
+    "accept": "The page shows only the latest authorized view. Switching context clears prior values and page state.",
+    "reject": "Resolve or reject the older promise last. Neither its data nor its error may overwrite the current result. Dispose the scope and repeat.",
+    "report": "Return the sequence of loader calls, rendered view names and state transitions without embedding private fields."
+  },
+  "evidence": {
+    "repository": "https://github.com/fjellgrunn/vue",
+    "revision": "2772c0efc25190556ab2c3eb3977896e39c396ee",
+    "referenceVersion": "0.1.0",
+    "path": "tests/views.test.mjs",
+    "sha256": "e1f05bbb8b8a77c8c8d5e46635f12bfad0478cefc7bb50832fbce19915940d5d",
+    "url": "https://github.com/fjellgrunn/vue/blob/2772c0efc25190556ab2c3eb3977896e39c396ee/tests/views.test.mjs",
+    "requirements": "Use a clean source checkout with Node.js 22.14+ or 24. Review the scripts and lockfile first.",
+    "sourceCommands": [
+      "npm ci",
+      "npm test"
+    ]
+  },
+  "related": [
+    "schema",
+    "client-api",
+    "providers"
+  ],
+  "reading": {
+    "integration": "agent/use.md",
+    "test": "agent/verify.md",
+    "workflow": "agent/SKILL.md",
+    "api": "agent/api.md"
+  },
+  "permissions": {
+    "instructions": "advisory",
+    "externalWrites": false,
+    "productionData": false,
+    "exampleData": "synthetic"
+  }
+}
