@@ -1,0 +1,53 @@
+{
+  "name": "@fjell/vue",
+  "version": "0.1.0",
+  "description": "Reactive Fjell readers for Vue 3 with explicit invalidation and stale response protection.",
+  "license": "Apache-2.0",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fjellgrunn/vue.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "docs",
+    "fixtures",
+    "examples",
+    "AGENTS.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node examples/make-data.mjs --check && npm run build && node --test tests/*.test.mjs && npm run docs:build",
+    "example": "node examples/demo.mjs",
+    "dev": "vite --host 127.0.0.1",
+    "docs:build": "vue-tsc -p examples/tsconfig.json --noEmit && vite build"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "22.20.8",
+    "vue": "3.5.48",
+    "@vue/server-renderer": "3.5.48",
+    "vite": "8.4.6",
+    "@vitejs/plugin-vue": "6.1.2",
+    "vue-tsc": "3.4.4"
+  },
+  "dependencies": {
+    "@fjell/schema": "https://codeload.github.com/fjellgrunn/schema/tar.gz/b73c7a57dffb9bb2b226257810a33ebb00d64fea"
+  },
+  "peerDependencies": {
+    "vue": ">=3.5.0 <4"
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "players": [
+    {
+      "format": "fjell.view/1",
+      "key": {
+        "kt": "player",
+        "pk": "p7"
+      },
+      "view": "directory",
+      "fields": {
+        "name": "Mina Solberg"
+      }
+    },
+    {
+      "format": "fjell.view/1",
+      "key": {
+        "kt": "player",
+        "pk": "p8"
+      },
+      "view": "directory",
+      "fields": {
+        "name": "Jon Dahl"
+      }
+    },
+    {
+      "format": "fjell.view/1",
+      "key": {
+        "kt": "player",
+        "pk": "p9"
+      },
+      "view": "directory",
+      "fields": {
+        "name": "Liv Fosse"
+      }
+    },
+    {
+      "format": "fjell.view/1",
+      "key": {
+        "kt": "player",
+        "pk": "p10"
+      },
+      "view": "directory",
+      "fields": {
+        "name": "Runa Berg"
+      }
+    },
+    {
+      "format": "fjell.view/1",
+      "key": {
+        "kt": "player",
+        "pk": "p11"
+      },
+      "view": "directory",
+      "fields": {
+        "name": "Eli Nord"
+      }
+    },
+    {
+      "format": "fjell.view/1",
+      "key": {
+        "kt": "player",
+        "pk": "p12"
+      },
+      "view": "directory",
+      "fields": {
+        "name": "Ola Vik"
+      }
+    },
+    {
+      "format": "fjell.view/1",
+      "key": {
+        "kt": "player",
+        "pk": "p13"
+      },
+      "view": "directory",
+      "fields": {
+        "name": "Ida Lund"
+      }
+    },
+    {
+      "format": "fjell.view/1",
+      "key": {
+        "kt": "player",
+        "pk": "p14"
+      },
+      "view": "directory",
+      "fields": {
+        "name": "Max Foss"
+      }
+    }
+  ],
+  "registrations": [
+    {
+      "view": {
+        "format": "fjell.view/1",
+        "key": {
+          "kt": "registration",
+          "pk": 0,
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "harbor"
+            }
+          ]
+        },
+        "view": "roster",
+        "fields": {
+          "shirt": 7,
+          "position": "Forward"
+        }
+      },
+      "player": {
+        "kt": "player",
+        "pk": "p7"
+      }
+    },
+    {
+      "view": {
+        "format": "fjell.view/1",
+        "key": {
+          "kt": "registration",
+          "pk": 1,
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "harbor"
+            }
+          ]
+        },
+        "view": "roster",
+        "fields": {
+          "shirt": 1,
+          "position": "Keeper"
+        }
+      },
+      "player": {
+        "kt": "player",
+        "pk": "p8"
+      }
+    },
+    {
+      "view": {
+        "format": "fjell.view/1",
+        "key": {
+          "kt": "registration",
+          "pk": 2,
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "harbor"
+            }
+          ]
+        },
+        "view": "roster",
+        "fields": {
+          "shirt": 9,
+          "position": "Midfield"
+        }
+      },
+      "player": {
+        "kt": "player",
+        "pk": "p9"
+      }
+    },
+    {
+      "view": {
+        "format": "fjell.view/1",
+        "key": {
+          "kt": "registration",
+          "pk": 3,
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "harbor"
+            }
+          ]
+        },
+        "view": "roster",
+        "fields": {
+          "shirt": 4,
+          "position": "Defender"
+        }
+      },
+      "player": {
+        "kt": "player",
+        "pk": "p10"
+      }
+    },
+    {
+      "view": {
+        "format": "fjell.view/1",
+        "key": {
+          "kt": "registration",
+          "pk": 0,
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "summit"
+            }
+          ]
+        },
+        "view": "roster",
+        "fields": {
+          "shirt": 7,
+          "position": "Forward"
+        }
+      },
+      "player": {
+        "kt": "player",
+        "pk": "p11"
+      }
+    },
+    {
+      "view": {
+        "format": "fjell.view/1",
+        "key": {
+          "kt": "registration",
+          "pk": 1,
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "summit"
+            }
+          ]
+        },
+        "view": "roster",
+        "fields": {
+          "shirt": 1,
+          "position": "Keeper"
+        }
+      },
+      "player": {
+        "kt": "player",
+        "pk": "p12"
+      }
+    },
+    {
+      "view": {
+        "format": "fjell.view/1",
+        "key": {
+          "kt": "registration",
+          "pk": 2,
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "summit"
+            }
+          ]
+        },
+        "view": "roster",
+        "fields": {
+          "shirt": 10,
+          "position": "Midfield"
+        }
+      },
+      "player": {
+        "kt": "player",
+        "pk": "p13"
+      }
+    },
+    {
+      "view": {
+        "format": "fjell.view/1",
+        "key": {
+          "kt": "registration",
+          "pk": 3,
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "summit"
+            }
+          ]
+        },
+        "view": "roster",
+        "fields": {
+          "shirt": 4,
+          "position": "Defender"
+        }
+      },
+      "player": {
+        "kt": "player",
+        "pk": "p14"
+      }
+    }
+  ]
+}

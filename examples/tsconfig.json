@@ -1,0 +1,13 @@
+{
+ "compilerOptions": {
+   "target":"ES2022",
+   "module":"ESNext",
+   "moduleResolution":"Bundler",
+   "strict":true,
+   "resolveJsonModule":true,
+   "noEmit":true,
+   "noUnusedLocals":true,
+   "noUncheckedIndexedAccess":true
+ },
+ "include":["*.vue","*.ts"]
+}

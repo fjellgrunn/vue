@@ -1,0 +1,442 @@
+@font-face {
+  font-family: DM;
+  src: url("/dm-sans.woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Fraunces;
+  src: url("/fraunces.woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #fbf7ea;
+  color: #0e3836;
+  font:
+    500 17px/1.5 DM,
+    system-ui,
+    sans-serif;
+}
+.shell {
+  max-width: 1024px;
+  margin: auto;
+  padding: 0 32px;
+  --accent: #a03624;
+  --badge: #ffb393;
+  --selected: #fae4d3;
+}
+.shell.summit {
+  --accent: #065c5c;
+  --badge: #90decb;
+  --selected: #d7efe1;
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.22em;
+}
+header,
+.teams,
+.brand,
+.race {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+header {
+  min-height: 76px;
+  border-bottom: 1px solid #b1bbad;
+  font-size: 15px;
+}
+header b {
+  color: #b64419;
+  margin: 0 0.4em;
+}
+.brand {
+  font:
+    630 29px Fraunces,
+    Georgia,
+    serif;
+  letter-spacing: -0.05em;
+  gap: 9px;
+  text-decoration: none;
+  margin-right: 12px;
+}
+.brand img {
+  border-radius: 8px;
+}
+.src {
+  margin-left: auto;
+  font-weight: 700;
+}
+h1,
+h2 {
+  font:
+    560 74px/1.05 Fraunces,
+    Georgia,
+    serif;
+  letter-spacing: -0.06em;
+  text-wrap: balance;
+  margin: 10px 0 15px;
+}
+p {
+  margin: 0;
+}
+.lead {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  align-items: center;
+  gap: 42px;
+  margin: 35px 0 24px;
+}
+.lead img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.lead p:last-child {
+  font-size: 18px;
+  max-width: 460px;
+}
+.label,
+.heading,
+small {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 12px;
+  font-weight: 790;
+}
+.lead .label {
+  color: #99401b;
+}
+button {
+  font:
+    660 16px/1.3 DM,
+    sans-serif;
+  color: inherit;
+  border: 1px solid #b1bbad;
+  background: none;
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 12px 18px;
+}
+button:hover {
+  border-color: #0e3836;
+  background: #f3eddc;
+}
+button:disabled {
+  cursor: wait;
+}
+:focus-visible {
+  outline: 3px solid #b83f09;
+  outline-offset: 3px;
+}
+.teams {
+  gap: 6px;
+  margin-bottom: 18px;
+}
+.teams button {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.teams button[aria-pressed="true"] {
+  background: #0e3836;
+  color: #fff9ed;
+  border-color: #0e3836;
+}
+i {
+  height: 17px;
+  width: 15px;
+  border-radius: 2px 2px 8px 8px;
+  display: inline-block;
+  background: linear-gradient(
+    110deg,
+    #bb3828 41%,
+    #ffda91 42% 58%,
+    #bb3828 59%
+  );
+}
+i.summit {
+  background: linear-gradient(
+    110deg,
+    #008880 41%,
+    #deffe6 42% 58%,
+    #008880 59%
+  );
+}
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.sheet {
+  background: #fffdf6;
+  border: 1px solid #b1bbad;
+  border-radius: 14px;
+  padding: 12px;
+}
+.row {
+  display: grid;
+  grid-template-columns: 65px 1fr max-content;
+  align-items: center;
+  text-align: left;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 15px;
+}
+.row strong {
+  font-weight: 700;
+}
+.heading {
+  color: #446460;
+}
+.row:last-child {
+  border-bottom-color: transparent;
+}
+/* Reserve four places while the next sheet loads. Otherwise the race
+   control moves under a pointer during a fast switch on narrow screens. */
+.list {
+  min-height: 240px;
+}
+.list button {
+  border-color: transparent;
+  min-height: 60px;
+}
+.list button[aria-pressed="true"] {
+  background: var(--selected);
+  border-color: var(--accent);
+}
+.list b {
+  padding-left: 14px;
+  display: inline-block;
+  color: var(--accent);
+}
+.list p {
+  padding: 16px;
+}
+.shirt {
+  display: grid;
+  place-items: center;
+  width: 37px;
+  height: 37px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff9ee;
+  font-weight: 750;
+}
+.detail {
+  background: #0d3c39;
+  color: #fff9ed;
+  border-radius: 14px;
+  padding: 27px 32px;
+  display: flex;
+  flex-direction: column;
+}
+.detail .label {
+  color: var(--badge);
+}
+h2 {
+  font-size: clamp(34px, 4.3vw, 50px);
+  margin-bottom: 5px;
+}
+.meta {
+  font-size: 16px;
+}
+.meta b {
+  padding: 0 4px;
+  color: var(--badge);
+}
+.trace {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 0.85fr;
+  gap: 12px;
+  border-top: 1px solid #63817b;
+  margin: 20px 0 16px;
+  padding-top: 12px;
+}
+.trace div {
+  display: grid;
+  position: relative;
+}
+.trace div + div::before {
+  content: "←";
+  position: absolute;
+  top: 45%;
+  left: -2.2em;
+  color: var(--badge);
+}
+small,
+.note {
+  color: #c5dfd3;
+}
+small {
+  font-size: 11px;
+}
+.trace strong {
+  font-size: 19px;
+}
+.note {
+  font-size: 14px;
+  max-width: 38ch;
+}
+.race {
+  margin: 21px 0 28px;
+  font-size: 15px;
+}
+.race button {
+  flex: none;
+  border-color: #0e3836;
+}
+footer {
+  border-top: 1px solid #b1bbad;
+  padding: 15px 0 30px;
+  font-size: 14px;
+  color: #446460;
+}
+@media (max-width: 900px) {
+  h1 {
+    font-size: 56px;
+  }
+  .row {
+    grid-template-columns: 48px 1fr max-content;
+    padding-inline: 10px;
+  }
+  .detail {
+    padding: 22px;
+  }
+  .layout {
+    gap: 14px;
+  }
+  .trace div + div::before {
+    left: -1.15em;
+  }
+  .heading {
+    font-size: 10px;
+  }
+}
+@media (max-width: 760px) {
+  .shell {
+    max-width: 570px;
+    padding-inline: 19px;
+  }
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  .lead {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: flex-start;
+    margin-block: 24px 17px;
+  }
+  .lead img {
+    height: 145px;
+    object-position: 50% 37%;
+  }
+  .lead p:last-child {
+    font-size: 16px;
+  }
+  .src {
+    font-size: 13px;
+  }
+  header {
+    font-size: 12px;
+    gap: 5px;
+    min-height: 62px;
+  }
+  header b {
+    margin: 0;
+  }
+  .brand {
+    font-size: 23px;
+    margin-right: 3px;
+  }
+  .brand img {
+    width: 25px;
+    height: 25px;
+  }
+  .teams button {
+    flex: auto;
+    justify-content: center;
+    font-size: 15px;
+    padding-inline: 7px;
+  }
+  .race {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .list {
+    min-height: 200px;
+  }
+  .list button {
+    min-height: 50px;
+    padding-block: 5px;
+  }
+  .detail {
+    padding: 24px;
+  }
+  .trace div + div::before {
+    left: -1.5em;
+  }
+  .row {
+    font-size: 15px;
+  }
+  .heading {
+    font-size: 10px;
+  }
+  .trace {
+    gap: 18px;
+  }
+  h1 {
+    font-size: clamp(40px, 12vw, 54px);
+  }
+}
+@media (max-width: 400px) {
+  .shell {
+    padding-inline: 14px;
+  }
+  .lead img {
+    height: 160px;
+  }
+  .row {
+    padding-inline: 6px;
+    grid-template-columns: 45px 1fr max-content;
+    gap: 5px;
+  }
+  .detail {
+    padding: 20px;
+  }
+  .brand {
+    gap: 5px;
+  }
+  .trace div + div::before {
+    display: none;
+  }
+  .trace {
+    gap: 8px;
+  }
+  small {
+    font-size: 10px;
+  }
+  .heading {
+    letter-spacing: 0.055em;
+  }
+  .src {
+    font-size: 12px;
+  }
+}
+
+.src svg {
+  vertical-align: middle;
+  margin-left: 0.2em;
+}
+.trace div + div::before,
+.row b {
+  font-family: system-ui, sans-serif;
+}

@@ -1,0 +1,18 @@
+{
+  "format": "fjell.selection/1",
+  "component": "vue",
+  "repository": "fjellgrunn/vue",
+  "language": "typescript",
+  "version": "0.1.0",
+  "distribution": "source",
+  "question": "Can a late response put the wrong player on a team sheet?",
+  "why": "Harbor and Summit both have a registration zero. These Vue 3 readers check the whole path and the projected fields, clear old data when the selection changes and ignore replies from an earlier selection.",
+  "constraints": "Use a local ref for static data. Use your application’s authorization layer to decide who may see which fields. If a full private Item reaches the browser, a display filter is already too late.",
+  "verify": [
+    "npm ci && npm test && npm run example && npm pack --dry-run",
+    "node --test --experimental-test-coverage tests/*.test.mjs"
+  ],
+  "example": "examples/demo.mjs",
+  "playbook": "docs/playbooks.md",
+  "expected": "The server example prints `<span>7</span>`. In the Vite demo, switch to Summit FC, then press **Race two reads**. The older reply arrives last. Eli Nord still holds Summit’s registration zero. [Open the component](examples/Sheet.vue) to see how it works."
+}
